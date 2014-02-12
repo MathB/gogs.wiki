@@ -1,9 +1,9 @@
 ## Dependencies
 
-* github.com/codegangsta/martini
-* github.com/lunny/xorm
-* github.com/go-sql-driver/mysql
-* [github.com/libgit2/git2go | github.com/str1ngs/go-git]
+- Web Framework: [github.com/codegangsta/martini](https://github.com/codegangsta/martini)
+* ORM: [github.com/lunny/xorm](https://github.com/lunny/xorm)
+* Database Driver: [github.com/go-sql-driver/mysql](https://github.com/go-sql-driver/mysql)
+* Git Binding: [[github.com/libgit2/git2go](https://github.com/libgit2/git2go)(Preferred) | [github.com/str1ngs/go-git](https://github.com/str1ngs/go-git)]
 
 ## Directory Structure
 
@@ -12,7 +12,7 @@
 * models   -  business logics
 * data     -  repositories root
 
-## Features
+## Roadmap
 
 Version 0.1
 * Register User
