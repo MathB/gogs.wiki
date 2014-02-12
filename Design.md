@@ -7,8 +7,8 @@
 
 ## Directory Structure
 
-* static   -  static web elements: css, js, images
-* views    -  web templates
+* public   -  static web elements: CSS, JS, images
+* templates    -  web templates
 * models   -  business logics
 * data     -  repositories root
 
