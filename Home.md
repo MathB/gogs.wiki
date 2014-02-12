@@ -1,1 +1,1 @@
-Welcome to the gogs wiki!
+- [Design](Design)
