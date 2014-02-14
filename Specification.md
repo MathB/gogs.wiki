@@ -1,6 +1,14 @@
 All documentation and comments should be written in English.
 
+### Terms
+
+- Constant Form: all upper case letters and underscore to separate words(e.g. `HTTP_PORT = 3000`).
+
 ### Configuration
 
 - All options should be put in `conf/app.ini` file in INI format.
-- All keys' name should use all upper cases and underscore except sections' name(e.g. `HTTP_PORT = 3000`).
+- All keys' name should use *Constant Form* except sections' name.
+
+### Source Code
+
+- All constants should use *Constant Form*.
