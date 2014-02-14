@@ -11,4 +11,4 @@ All documentation and comments should be written in English.
 
 ### Source Code
 
-- All constants should use *Constant Form*.
+- All constants should use *Constant Form* with prefix of certain type(e.g. `UT_INDIVIDUAL` for user type of individual).
