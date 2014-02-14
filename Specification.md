@@ -11,5 +11,6 @@ All documentation and comments should be written in English.
 
 ### Source Code
 
+- All files should have LICENSE notification in the first line.
 - All variables(block), constants(block), functions, methods, types(block) should have comments.
 - All constants should use *Constant Form* with prefix of certain type(e.g. `UT_INDIVIDUAL` for user type of individual).
