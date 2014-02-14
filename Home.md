@@ -5,4 +5,4 @@
 
 ### Road Map
 
-See [Trello](https://trello.com/gogits)(Private) board.
+See [Milestones](https://github.com/gogits/gogs/issues/milestones) page.
