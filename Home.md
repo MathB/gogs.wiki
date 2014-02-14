@@ -1,7 +1,8 @@
-### Standards
+### Overview
 
 - [Design](Design)
 - [Specification](Specification)
+- [Features](Features)
 
 ### Road Map
 
