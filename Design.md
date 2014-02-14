@@ -18,16 +18,6 @@
 
 ## Roadmap
 
-Version 0.1
-* Register User
-* User Login
-* Create public repository
-* Fork public repository
-* Delete public repository
-* List repository dirs and files
-* Settings: public key
-* Git/ssh protocol supports
-
 Version 0.2
 * Online Markdown Editor
 * Https protocol supports
