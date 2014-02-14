@@ -1,3 +1,5 @@
+All documentation and comments should be written in English.
+
 ### Configuration
 
 - All options should be put in `conf/app.ini` file in INI format.
