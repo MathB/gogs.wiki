@@ -13,15 +13,13 @@
 - public   -  static web elements: CSS, JS, images, fonts
 - routers - controller logics
 - templates    -  web templates
-- utils - helper functions and methods
-* data     -  repositories root
+- modules - helper modules
+- data     -  repositories root
 
 ## Roadmap
 
 Version 0.2
 * Online Markdown Editor
-* Https protocol supports
-* Repository search
 * User search
 * Create orignaziation
 * Message center
