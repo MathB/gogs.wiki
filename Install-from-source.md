@@ -14,6 +14,12 @@
 ### Install
 
 ```
+gopm bin -u github.com/gogits/gogs path/to/your/location
+```
+
+Or
+
+```
 # Download and install dependencies
 $ go get -u github.com/codegangsta/martini
 $ go get -u github.com/martini-contrib/sessions
