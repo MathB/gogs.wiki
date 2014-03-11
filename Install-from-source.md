@@ -33,7 +33,7 @@ $ go install -v
 # Download and install main program
 $ go get github.com/gogits/gogs
 $ cd $GOPATH/src/github.com/gogits/gogs
-$ go install -v && go build && ./gogs
+$ go install -v && go build && ./gogs web
 ```
 
 Now, the Gogs server is running on your machine!
