@@ -1,1 +1,35 @@
 ## Dependencies
+
+### Overall
+
+- [Go Programming Language](http://golang.org): Version >= Go 1.1
+- [libgit2](http://libgit2.github.com/): Release [0.20.0](https://github.com/libgit2/libgit2/tree/v0.20.0)
+
+### Third-party packages
+
+- [martini](https://github.com/codegangsta/martini)
+- [martini-contrib/session](https://github.com/martini-contrib/sessions)
+- [git2go](https://github.com/libgit2/git2go): Commit [054268a63418b03892bfd4c6a509a0294660074b](https://github.com/libgit2/git2go/tree/054268a63418b03892bfd4c6a509a0294660074b)
+
+### Install
+
+```
+# Download and install dependencies
+$ go get -u github.com/codegangsta/martini
+$ go get -u github.com/martini-contrib/sessions
+$ go get -u github.com/libgit2/git2go # This will certainly fail
+
+# Change git2go version and re-install
+$ cd $GOPATH/src/github.com/libgit2/git2go
+$ git checkout 054268a63418b03892bfd4c6a509a0294660074b
+$ go install -v
+
+# Download and install main program
+$ go get github.com/gogits/gogs
+$ cd $GOPATH/src/github.com/gogits/gogs
+$ go install -v && go build && ./gogs
+```
+
+Now, the Gogs server is running on your machine!
+
+See [Configuration] (Configuration) to go further.
