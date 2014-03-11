@@ -14,27 +14,25 @@
 ### Install
 
 ```
-gopm bin -u github.com/gogits/gogs path/to/your/location
+# Download main program and dependencies
+$ go get -u -d github.com/gogits/gogs
+
+# Install dependencies and build main program
+$ cd $GOPATH/src/github.com/gogits/gogs
+$ gopm build -v
 ```
 
 Or
 
 ```
-# Download and install dependencies
-$ go get -u github.com/codegangsta/martini
-$ go get -u github.com/martini-contrib/sessions
-$ go get -u github.com/libgit2/git2go # This will certainly fail
+# Download main program and dependencies
+$ go get -u -d github.com/gogits/gogs
 
-$ go get -u github.com/gogits/logs
-$ go get -u github.com/gogits/binding
-
-# Change git2go version and re-install
+# Change git2go version
 $ cd $GOPATH/src/github.com/libgit2/git2go
 $ git checkout 054268a63418b03892bfd4c6a509a0294660074b
-$ go install -v
 
-# Download and install main program
-$ go get github.com/gogits/gogs
+# Install dependencies and build main program
 $ cd $GOPATH/src/github.com/gogits/gogs
 $ go install -v && go build
 ```
