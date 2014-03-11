@@ -45,4 +45,4 @@ Now, the Gogs server is ready to run on your machine!
  - Install [bee](https://github.com/beego/bee) tool: `go get -u github.com/beego/bee`
 - For deployment, just use `./gogs web`
 
-See [Configuration] (Configuration) to go further.
+See [Configuration](Configuration) to go further.
