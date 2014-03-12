@@ -1,8 +1,13 @@
 ## Requirements
 
+- [MySQL](http://dev.mysql.com/downloads/mysql/)
 - [git](http://git-scm.com/)
 - [libgit2](http://libgit2.github.com/): Release [0.20.0](https://github.com/libgit2/libgit2/tree/v0.20.0)
 
+### Install Database
+
+[MySQL](http://dev.mysql.com/downloads/mysql/): Just download and follow the instruction.
+ 
 ## Max OS X
 
 Assume you've installed [Homebrew](http://brew.sh/) already.
