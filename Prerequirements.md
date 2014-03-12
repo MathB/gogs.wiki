@@ -6,7 +6,7 @@
 
 ### Install Database
 
-[MySQL](http://dev.mysql.com/downloads/mysql/): Just download and follow the instruction.
+- [MySQL](http://dev.mysql.com/downloads/mysql/): Just download and follow the instruction, **REMEMBER** to create a database called `gogs`.
  
 ### Install other requirements
 #### Max OS X
