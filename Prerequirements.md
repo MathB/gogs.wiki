@@ -16,6 +16,7 @@ $ brew install libgit2
 ## Linux
 
 ```
+$ sudo apt-get install git
 $ cd /etc
 $ wget https://github.com/libgit2/libgit2/archive/v0.20.0.zip
 $ unzip v0.20.0.zip && mv v0.20.0.zip libgit2
