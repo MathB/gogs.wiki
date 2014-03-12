@@ -8,7 +8,8 @@
 
 [MySQL](http://dev.mysql.com/downloads/mysql/): Just download and follow the instruction.
  
-## Max OS X
+### Install other requirements
+#### Max OS X
 
 Assume you've installed [Homebrew](http://brew.sh/) already.
 
@@ -18,7 +19,7 @@ $ brew install git
 $ brew install libgit2
 ```
 
-## Linux
+#### Linux
 
 ```
 $ sudo apt-get install git
