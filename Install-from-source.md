@@ -3,8 +3,6 @@
 ### Overall
 
 - [Go Programming Language](http://golang.org): Version >= Go 1.1
-- [git](http://git-scm.com/)
-- [libgit2](http://libgit2.github.com/): Release [0.20.0](https://github.com/libgit2/libgit2/tree/v0.20.0)
 
 ### Third-party packages
 
