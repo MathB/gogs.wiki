@@ -6,6 +6,7 @@
 
 ### Installation
 
+- [Prerequirements](Prerequirements)
 - [Install from binary](https://github.com/gogits/gogs/wiki/Install-from-binary)
 - [Install from source](https://github.com/gogits/gogs/wiki/Install-from-source)
 - [Configuration](Configuration)
