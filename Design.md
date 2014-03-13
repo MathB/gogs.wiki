@@ -16,11 +16,3 @@
 - modules - helper modules
 - data     -  repositories root
 
-## Roadmap
-
-Version 0.2
-* Online Markdown Editor
-* User search
-* Create orignaziation
-* Message center
-
