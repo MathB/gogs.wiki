@@ -4,7 +4,7 @@ The default configuration is saved in `conf/app.ini`, you do **NOT** need to edi
 
 ## Custom configuration
 
-So how to do custom configuration if you are not allowed to edit `conf/app.ini`? Well, create `conf/custom.ini` then! Overwrite corresponding key in corresponding section in `conf/custom.ini`.
+So how to do custom configuration if you are not allowed to edit `conf/app.ini`? Well, create `custom/conf/app.ini` then! Overwrite corresponding key in corresponding section in `custom/conf/app.ini`.
 
 For example, to change the root path of where repository raw data being stored, add something like follows:
 
@@ -25,4 +25,4 @@ PASSWD = root
 Yes, why don't you just edit `conf/app.ini`? The reason is that to keep your custom configuration safe:
 
 - For people who install from binary, every time after you ship the program, can just simply copy and paste without re-configuring anything.
-- For people who install from source, we've ruled out the `conf/custom.ini` in `.gitignore` so it will not cause changes in version control which you have to do batch of other stuff before updating.
+- For people who install from source, we've ruled out the `custom/conf/app.ini` in `.gitignore` so it will not cause changes in version control which you have to do batch of other stuff before updating.
