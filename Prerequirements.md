@@ -24,6 +24,10 @@ $ sudo apt-get update
 $ sudo apt-get install git
 ```
 
+#### Windows
+
+[Download and install git](http://git-scm.com/downloads)
+
 ## Install Gogs
 
 - [Install from binary](Install-from-binary)
