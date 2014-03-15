@@ -13,15 +13,11 @@
 ### Install
 
 ```
-# Download main program and dependencies
-$ go get -u -d github.com/gogits/gogs
-
 # Check update of gopm
 $ gopm update -v
 
-# Install dependencies and build main program
-$ cd $GOPATH/src/github.com/gogits/gogs
-$ gopm build -v
+# Download and build binary
+$ gopm bin -v gogs path/to/anywhere
 ```
 
 Or
