@@ -17,7 +17,7 @@
 $ gopm update -v
 
 # Download and build binary
-$ gopm bin -v gogs path/to/anywhere
+$ gopm bin -u -v gogs path/to/anywhere
 ```
 
 Or
