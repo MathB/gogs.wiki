@@ -2,7 +2,6 @@
 
 - [MySQL](http://dev.mysql.com/downloads/mysql/): Version >= 5.1
 - [git](http://git-scm.com/)
-- [libgit2](http://libgit2.github.com/): Release [0.20.0](https://github.com/libgit2/libgit2/tree/v0.20.0)
 
 ### Install Database
 
@@ -15,20 +14,13 @@ Assume you've installed [Homebrew](http://brew.sh/) already.
 
 ```
 $ brew update
-$ brew install git 
-$ brew install libgit2
+$ brew install git
 ```
 
 #### Linux
 
 ```
 $ sudo apt-get install git
-$ cd /etc
-$ wget https://github.com/libgit2/libgit2/archive/v0.20.0.zip
-$ unzip v0.20.0.zip && mv v0.20.0.zip libgit2
-$ mkdir libgit2/build && cd libgit2/build
-$ cmake ..
-$ cmake --build . --target install
 ```
 
 ## Install Gogs
