@@ -11,6 +11,10 @@
 - [Install from source](https://github.com/gogits/gogs/wiki/Install-from-source)
 - [Configuration](Configuration)
 
+### Go Further
+
+- [Custom your server](Custom-your-server)
+
 ### Road Map
 
 See [Milestones](https://github.com/gogits/gogs/issues/milestones) page.
