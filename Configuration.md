@@ -9,8 +9,7 @@ So how to do custom configuration if you are not allowed to edit `conf/app.ini`?
 For example, to change the root path of where repository raw data being stored, add something like follows:
 
 ```
-[repository]
-ROOT = /Users/jiahuachen/git/gogs-repositories
+RUN_USER= jiahuachen
 ```
 
 Of course, you want to change database setting as well:
