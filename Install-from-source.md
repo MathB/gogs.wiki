@@ -9,26 +9,32 @@
 - [github.com/codegangsta/martini](https://github.com/codegangsta/martini)
 - [github.com/martini-contrib/sessions](https://github.com/martini-contrib/sessions)
 - [github.com/lunny/xorm](https://github.com/lunny/xorm)
+- [github.com/libgit2/git2go](https://github.com/libgit2/git2go): Commit [054268a63418b03892bfd4c6a509a0294660074b](https://github.com/libgit2/git2go/tree/054268a63418b03892bfd4c6a509a0294660074b)
 
 ### Install
 
 ```
-# Check update of gopm
-$ gopm update -v
+# Download main program and dependencies
+$ go get -u -d github.com/gogits/gogs
 
-# Download and build binary
-$ gopm bin -u -v gogs path/to/anywhere
+# Install dependencies and build main program
+$ cd $GOPATH/src/github.com/gogits/gogs
+$ gopm build -v
 ```
 
 Or
 
 ```
-# Download and install dependencies
-$ go get -u github.com/gogits/gogs
+# Download main program and dependencies
+$ go get -u -d github.com/gogits/gogs
 
-# Build main program
+# Change git2go version
+$ cd $GOPATH/src/github.com/libgit2/git2go
+$ git checkout 054268a63418b03892bfd4c6a509a0294660074b
+
+# Install dependencies and build main program
 $ cd $GOPATH/src/github.com/gogits/gogs
-$ go build
+$ go install -v && go build
 ```
 
 Now, the Gogs server is ready to run on your machine!
