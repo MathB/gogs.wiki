@@ -1,13 +1,14 @@
 ## Dependencies
 
 - Web Framework: [github.com/codegangsta/martini](https://github.com/codegangsta/martini)
-- UI Framework: [TODC Bootstrap](http://todc.github.io/todc-bootstrap/)
+- UI Framework: [TODC Bootstrap](http://todc.github.io/todc-bootstrap/) + [Font Awesome](http://fontawesome.io/)
 - ORM: [github.com/lunny/xorm](https://github.com/lunny/xorm)
 - Database Driver: [github.com/go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) or [github.com/lib/pq](https://github.com/lib/pq)
 
 ## Directory Structure
 
 - `/conf` - configuration files
+ - `content` - global content
  - `/gitignore` - .gitignore files for supported languages
  - `/license` - license files for supported licenses
 - `/models` -  business logics
