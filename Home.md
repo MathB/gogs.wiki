@@ -13,7 +13,7 @@
 
 ### Go Further
 
-- [Custom your server](Custom-your-server)
+- [Custom your Gogs](Custom-your-Gogs)
 
 ### Road Map
 
