@@ -19,6 +19,8 @@ USER = root
 PASSWD = root
 ```
 
+Yes, that's all. Let's [run](https://github.com/gogits/gogs/wiki/Configuration-and-run#run-gogs-server) it.
+
 ### Default configuration
 
 The default configuration is saved in `conf/app.ini`, you do **NOT** need to edit it at all.
