@@ -1,8 +1,10 @@
-## Default configuration
+## Configuration
+
+### Default configuration
 
 The default configuration is saved in `conf/app.ini`, you do **NOT** need to edit it at all.
 
-## Custom configuration
+### Custom configuration
 
 So how to do custom configuration if you are not allowed to edit `conf/app.ini`? Well, create `custom/conf/app.ini` then! Overwrite corresponding key in corresponding section in `custom/conf/app.ini`.
 
@@ -19,9 +21,15 @@ Of course, you want to change database setting as well:
 PASSWD = root
 ```
 
-## Why are we doing this?
+### Why are we doing this?
 
 Yes, why don't you just edit `conf/app.ini`? The reason is that to keep your custom configuration safe:
 
 - For people who install from binary, every time after you ship the program, can just simply copy and paste without re-configuring anything.
 - For people who install from source, we've ruled out the `custom/conf/app.ini` in `.gitignore` so it will not cause changes in version control which you have to do batch of other stuff before updating.
+
+## Run Gogs server
+
+- For developers, you can enable live compile by executing `bee run` in the Gogs source folder
+ - Install [bee](https://github.com/beego/bee) tool: `go get -u github.com/beego/bee`
+- For deployment, just use `./gogs web`
