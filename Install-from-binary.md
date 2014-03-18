@@ -1,1 +1,1 @@
-No release yet.
+Since we do not have any public official release, you're free to download up-to-date binary from [gobuild.io](https://gobuild.io/download/github.com/gogits/gogs).
