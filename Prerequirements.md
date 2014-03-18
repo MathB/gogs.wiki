@@ -1,11 +1,16 @@
 ## Requirements
 
-- [MySQL](http://dev.mysql.com/downloads/mysql/): Version >= 5.1
+- [MySQL](http://dev.mysql.com): Version >= 5.1 or [PostgreSQL](http://www.postgresql.org/)
 - [git](http://git-scm.com/)
 
 ### Install Database
 
-- [MySQL](http://dev.mysql.com/downloads/mysql/): Just download and follow the instruction, **REMEMBER** to create a database called `gogs`.
+Gogs supports both MySQL and PostgreSQL, based on your choice, install either one of them:
+
+- [MySQL](http://dev.mysql.com/downloads/mysql/)
+- [PostgreSQL](http://www.postgresql.org/download/)
+
+**REMEMBER** to create a database called `gogs`(default).
  
 ### Install other requirements
 #### Max OS X
