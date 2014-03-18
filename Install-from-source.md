@@ -38,10 +38,4 @@ $ cd $GOPATH/src/github.com/gogits/gogs
 $ go build
 ```
 
-Now, the Gogs server is ready to run on your machine!
-
-- For developers, you can enable live compile by executing `bee run` in the Gogs source folder
- - Install [bee](https://github.com/beego/bee) tool: `go get -u github.com/beego/bee`
-- For deployment, just use `./gogs web`
-
 See [Configuration](Configuration) to go further.
