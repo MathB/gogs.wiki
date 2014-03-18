@@ -38,4 +38,4 @@ $ cd $GOPATH/src/github.com/gogits/gogs
 $ go build
 ```
 
-See [Configuration](Configuration) to go further.
+See [Configuration and run](Configuration-and-run) to go further.
