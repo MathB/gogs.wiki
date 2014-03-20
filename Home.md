@@ -15,6 +15,7 @@
 
 - [Custom your Gogs](Custom-your-Gogs)
 - [Troubleshooting](Troubleshooting)
+- [Administration](Administration)
 
 ### Road Map
 
