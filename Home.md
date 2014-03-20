@@ -14,8 +14,8 @@
 ### Go Further
 
 - [Custom your Gogs](Custom-your-Gogs)
-- [Troubleshooting](Troubleshooting)
 - [Administration](Administration)
+- [Troubleshooting](Troubleshooting)
 
 ### Road Map
 
