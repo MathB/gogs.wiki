@@ -2,7 +2,7 @@
 
 ### Overall
 
-- [Go Programming Language](http://golang.org): Version >= 1.1
+- [Go Programming Language](http://golang.org): Version >= 1.2
 
 ### Third-party packages
 
