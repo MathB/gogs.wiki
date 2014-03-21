@@ -9,6 +9,7 @@
 - [github.com/codegangsta/cli](https://github.com/codegangsta/cli)
 - [github.com/codegangsta/martini](https://github.com/codegangsta/martini)
 - [github.com/martini-contrib/sessions](https://github.com/martini-contrib/sessions)
+- [github.com/beego/redigo/redis](https://github.com/beego/redigo/redis)
 - [github.com/Unknwon/com](https://github.com/Unknwon/com)
 - [github.com/Unknwon/cae](https://github.com/Unknwon/cae)
 - [github.com/Unknwon/goconfig](https://github.com/Unknwon/goconfig)
