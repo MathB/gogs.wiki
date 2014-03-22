@@ -16,6 +16,7 @@
  - `/auth` - authorization and forms
  - `/base` - base functions and types
  - `/log` - log wrapper of gogits/log
+ - `/mailer` - mail service
  - `/middleware` - custom middlewares  
 - `public`   -  static web elements: CSS, JS, images, fonts
 - `routers` - controller logics
