@@ -1,11 +1,11 @@
 ## Requirements
 
-- [MySQL](http://dev.mysql.com): Version >= 5.1 or [PostgreSQL](http://www.postgresql.org/)
+- [MySQL](http://dev.mysql.com): Version >= 5.1 or [PostgreSQL](http://www.postgresql.org/) or **NOTHING**.
 - [git](http://git-scm.com/)
 
 ### Install Database
 
-Gogs supports both MySQL and PostgreSQL, based on your choice, install either one of them:
+Gogs supports MySQL, PostgreSQL and SQLite3(binary release only), based on your choice, install either one of them or skip this step:
 
 - [MySQL](http://dev.mysql.com/downloads/mysql/)
 - [PostgreSQL](http://www.postgresql.org/download/)
