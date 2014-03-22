@@ -1,4 +1,4 @@
-## Dependencies
+## Requirements
 
 - Web Framework: [github.com/codegangsta/martini](https://github.com/codegangsta/martini)
 - UI Framework: [TODC Bootstrap](http://todc.github.io/todc-bootstrap/) + [Font Awesome](http://fontawesome.io/)
