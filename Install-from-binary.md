@@ -2,8 +2,8 @@ You're free to download up-to-date binary from [gobuild.io](https://gobuild.io/d
 
 ### V0.2.0(2014-4-1)
 
-- Windows(i386 amd64)
-- Linux(i386 amd64)
-- Mac OS X(i386 amd64)
+- Windows(SQLite built-in): i386 amd64
+- Linux: i386 amd64(SQLite built-in)
+- Mac OS X: i386 amd64(SQLite built-in)
 
 See [Configuration and run](Configuration-and-run) to go further.
