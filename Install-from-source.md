@@ -11,6 +11,7 @@
 - [github.com/Unknwon/cae](https://github.com/Unknwon/cae)
 - [github.com/Unknwon/goconfig](https://github.com/Unknwon/goconfig)
 - [github.com/dchest/scrypt](https://github.com/dchest/scryp)
+- [github.com/nfnt/resize](https://github.com/nfnt/resize)
 - [github.com/Unknwon/com](https://github.com/Unknwon/com)
 - [github.com/go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) or [github.com/lib/pq](https://github.com/lib/pq)
 - [github.com/beego/redigo/redis](https://github.com/beego/redigo/redis) or [github.com/beego/memcache](https://github.com/beego/memcache)
