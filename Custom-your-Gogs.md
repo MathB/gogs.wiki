@@ -1,1 +1,1 @@
-To explore more awesome features of Gogs, you need to fully understand its configuration, and this section will definitely teach you how.
+To explore more awesome features of Gogs, you need to fully understand its configuration, and this section will definitely lead you from nothing to everything.
