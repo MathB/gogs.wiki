@@ -1,3 +1,15 @@
+### Setup server locally
+
+#### Cannot clone through `HTTP/HTTPS`
+
+As default, Gogs server listens port 3000, so if you want to clone project through `HTTP/HTTPS`, you should execute command like the following:
+
+```
+git clone http://localhost:3000/gogits/gogs.git
+```
+
+Do not forget the port number!
+
 ### Use Gmail as mailer
 
 #### Error 534: `Please log in via your web browser and then try again`
