@@ -8,12 +8,13 @@
 ## Directory Structure
 
 - `/conf` - configuration files
- - `content` - global content
+ - `/content` - global content
  - `/gitignore` - .gitignore files for supported languages
  - `/license` - license files for supported licenses
 - `/models` -  business logics
 - `/modules` - helper modules
  - `/auth` - authorization and forms
+ - `/avatar` - avatar cache service
  - `/base` - base functions and types
  - `/log` - log wrapper of gogits/log
  - `/mailer` - mail service
@@ -21,4 +22,3 @@
 - `public`   -  static web elements: CSS, JS, images, fonts
 - `routers` - controller logics
 - `templates`    -  web templates
-
