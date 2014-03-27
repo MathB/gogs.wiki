@@ -1,3 +1,3 @@
-### V0.2.0(2014-4-1)
+### V0.2.0 RC(2014-3-29)
 
-- First public release.
+- First public release candidate.
