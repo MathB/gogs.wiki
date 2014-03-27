@@ -1,0 +1,7 @@
+This sheet shows the known issues with latest **release(v0.2.0)** version, be aware of them will reduce exceptions and improve your user experience. Some of them might be fixed in up-to-date code. See [Change Log](Change-Log) for getting up-to-date information about what issue has been fixed since last release.
+
+### Git
+
+#### Git Push with error `cannot find parent commit of XXX`
+
+As we've testes so far, this error only occurs when your repository was cloned by something like `git clone --depth=XX` which specified the depth of clone.
