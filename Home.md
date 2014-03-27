@@ -1,7 +1,7 @@
 ### Overview
 
 - [Design](Design)
-- [Specification](Specification)
+- [Known Issues](Known-Issues)
 - [Change Log](Change Log)
 
 ### Installation
