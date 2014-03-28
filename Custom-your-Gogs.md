@@ -37,6 +37,11 @@ If you see anything like `%(X)s`, it's the feature powered by [goconfig](https:/
 
 ## Mailer
 
+- `ENABLED`: To indicate whether enable mail service of any.
+- `HOST`: SMTP mail host address.
+- `USER`: User name of system mailer(usually just your e-mail address).
+- `PASSWD`: Password of you mailer.
+
 ## Cache
 
 ## Session
