@@ -25,9 +25,15 @@ If you see anything like `%(X)s`, it's the feature powered by [goconfig](https:/
 
 ## Security
 
-- `INSTALL_LOCK`: 
+- `INSTALL_LOCK`: To indicate whether allow open install page(setting admin account involved so it's a very important value).
+- `SECRET_KEY`: Global secret key for your server security, you'd better change it.
 
 ## Service
+
+- `REGISTER_EMAIL_CONFIRM`: This enables mail confirmation of registration, requires enabled `Mailer`.
+- `DISENABLE_REGISTERATION`: Disenables registration which only admin can create account for users.
+- `REQUIRE_SIGNIN_VIEW`: This forces users to log in to view any page.
+- `ENABLE_NOTIFY_MAIL`: This indicates whether send e-mail to watchers of repository when something happens like create issue, requires enabled `Mailer`.
 
 ## Mailer
 
