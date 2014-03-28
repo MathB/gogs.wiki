@@ -8,4 +8,4 @@ As we've testes so far, this error only occurs when your repository was cloned b
 
 #### `git push` was succeed but with extra log
 
-Currently, for testing purpose we put those log(`remote: 2014/03/28 06:53:27 [T] action.CommitRepoAction(start): XX`) into response but it doesn't affect anything to cause fail operation.
+Currently, for testing purpose we put those log(`remote: 2014/03/28 06:53:27 [T] action.CommitRepoAction(start): XX`) into response but it doesn't affect anything to cause fail operation, which however tells you that your push operation was succeed.
