@@ -2,6 +2,10 @@ This sheet shows the known issues with latest **release(v0.2.0)** version, be aw
 
 ### Git
 
-#### Git Push with error `cannot find parent commit of XXX`
+#### `git push` with error `cannot find parent commit of XXX`
 
 As we've testes so far, this error only occurs when your repository was cloned by something like `git clone --depth=XX` which specified the depth of clone.
+
+#### `git push` was succeed but with extra log
+
+Currently, for testing purpose we put those log into response but it doesn't affect anything to cause fail operation.
