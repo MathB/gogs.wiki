@@ -2,6 +2,8 @@ To explore more awesome features of Gogs, you need to fully understand its confi
 
 Before we get started, make sure you know any change of configuration should be made in `custom/conf/app.ini` rather than `conf/app.ini`.
 
+If you see anything like `%(X)s`, it's the feature powered by [goconfig](https://github.com/Unknwon/goconfig) for reading value recursively.
+
 ## Overall
 
 - `APP_NAME`: Application name of server, change to whatever you want.
@@ -11,11 +13,19 @@ Before we get started, make sure you know any change of configuration should be 
 
 ## Repository
 
+- `ROOT`: Root path of repositories that will be stored for all users.
+
 ## Server
+
+- `DOMAIN`: Domain name of your server.
+- `ROOT_URL`: Cut out the port number if you deploy Gogs in public domain.
+- `HTTP_PORT`: HTTP port you want Gogs server to listen.
 
 ## Database
 
 ## Security
+
+- `INSTALL_LOCK`: 
 
 ## Service
 
