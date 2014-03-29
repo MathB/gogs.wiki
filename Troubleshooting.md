@@ -4,7 +4,10 @@
 
 #### `Repository/User name contains illegal characters`
 
-In order to prevent unexpected exceptions, your user/repository name will be considered as illegal if they contain any of following word: `".git", "raw", "user", "help", "stars", "issues", "pulls", "commits",  "repo", "template", "admin"`.
+In order to prevent unexpected exceptions, your user/repository name will be considered as illegal if they match any of the following rules: 
+
+- Name equals to any word of `"raw", "install", "api", "avatar", "user", "help", "stars", "issues", "pulls", "commits", "repo", "template", "admin"`.
+- Name has suffix `".git"`.
 
 ### Use Gmail as mailer
 
