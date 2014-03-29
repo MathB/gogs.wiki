@@ -1,5 +1,9 @@
 This sheet shows the known issues with latest **release(v0.2.0)** version, be aware of them will reduce exceptions and improve your user experience. Some of them might be fixed in up-to-date code. See [Change Log](Change-Log) for getting up-to-date information about what issue has been fixed since last release.
 
+### Compatibility
+
+Due to security problem that is described in [#42](https://github.com/gogits/gogs/issues/42), `v0.3.0` will not be compatible with `v0.2.0`. However, we may provide feature that allows you send reset password e-mail to all of your users.
+
 ### Git
 
 #### `git push` with error `cannot find parent commit of XXX`
