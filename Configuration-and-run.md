@@ -1,26 +1,5 @@
 ## Configuration
 
-### Starter configuration(for just try)
-
-Here is the minimal steps for starters(require **MySQL** and **git**):
-
-1. Create file `custom/conf/app.ini`.
-2. Add key `RUN_USER` and set value to yours.
-3. Add key `database -> USER` and set value to your database user name.
-4. Add key `database -> PASSWD` and set value to your database password(skip this if no password).
-
-Sample starter configuration file:
- 
-```
-RUN_USER = jiahuachen
-
-[database]
-USER = root
-PASSWD = root
-```
-
-Yes, that's all. Let's [run](https://github.com/gogits/gogs/wiki/Configuration-and-run#run-gogs-server) it.
-
 ### Default configuration
 
 The default configuration is saved in `conf/app.ini`, you do **NOT** need to edit it at all.
@@ -54,3 +33,5 @@ Yes, why don't you just edit `conf/app.ini`? The reason is that to keep your cus
 - For developers, you can enable live compile by executing `bee run` in the Gogs source folder
  - Install [bee](https://github.com/beego/bee) tool: `go get -u github.com/beego/bee`
 - For deployment, just use `./gogs web`
+
+Finally, go to `/install` to do your first-time run configuration.
