@@ -8,7 +8,7 @@ Due to security problem that is described in [#42](https://github.com/gogits/gog
 
 #### Issue
 
-We're going to add a new issue-user relation table for recording statistic information of an issue and a user in a repository in `v0.3.0`, so the current statistic system of issue will be replaced.
+We're going to add a new issue-user relation table for recording statistic information of an issue and a user in a repository in `v0.3.0`, so the current statistic system of issue will be replaced, which program still working but with wrong statistic information.
 
 ### Git
 
