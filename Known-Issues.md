@@ -2,7 +2,13 @@ This sheet shows the known issues with latest **release(v0.2.0)** version, be aw
 
 ### Compatibility
 
+#### User
+
 Due to security problem that is described in [#42](https://github.com/gogits/gogs/issues/42), `v0.3.0` will not be compatible with `v0.2.0`. However, we may provide feature that allows you send reset password e-mail to all of your users.
+
+#### Issue
+
+We're going to add a new issue-user relation table for recording statistic information of an issue and a user in a repository in `v0.3.0`, so the current statistic system of issue will be replaced.
 
 ### Git
 
