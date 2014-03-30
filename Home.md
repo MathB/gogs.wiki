@@ -13,7 +13,7 @@
 
 ### Go Further
 
-- [Custom your Gogs](Custom-your-Gogs)
+- [Customize your Gogs](Customize-your-Gogs)
 - [FAQs](FAQs)
 - [Troubleshooting](Troubleshooting)
 
