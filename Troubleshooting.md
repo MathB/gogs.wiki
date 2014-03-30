@@ -1,5 +1,11 @@
 ### Setup server locally
 
+### Git
+
+#### `git push` through SSH get error `bash /path/to/gogs: no such file or directory`
+
+That's because you change the location of Gogs server after a while and the old path was hard coded into `~/.ssh/authorized_keys` file.
+
 ### Register/create user/repository
 
 #### `Repository/User name contains illegal characters`
