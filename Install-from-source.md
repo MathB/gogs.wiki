@@ -8,7 +8,7 @@
 
 - [github.com/codegangsta/cli](https://github.com/codegangsta/cli)
 - [github.com/codegangsta/martini](https://github.com/codegangsta/martini)
-- [github.com/Unknwon/cae](https://github.com/Unknwon/cae)
+- [github.com/Unknwon/cae/zip](https://github.com/Unknwon/cae)
 - [github.com/Unknwon/goconfig](https://github.com/Unknwon/goconfig)
 - [github.com/dchest/scrypt](https://github.com/dchest/scryp)
 - [github.com/nfnt/resize](https://github.com/nfnt/resize)
