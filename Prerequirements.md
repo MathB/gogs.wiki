@@ -10,7 +10,7 @@ Gogs supports MySQL, PostgreSQL and SQLite3(binary release only), based on your 
 - [MySQL](http://dev.mysql.com/downloads/mysql/)
 - [PostgreSQL](http://www.postgresql.org/download/)
 
-**REMEMBER** use `conf/mysql.sql` to create a database called `gogs`(default).
+**REMEMBER** use `conf/mysql.sql` to create a database called `gogs`(default). If you create it manually, make sure the encoding is `utf8`.
  
 ### Install other requirements
 #### Max OS X
