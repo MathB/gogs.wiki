@@ -30,6 +30,8 @@ Yes, why don't you just edit `conf/app.ini`? The reason is that to keep your cus
 
 ## Run Gogs server
 
+Before you start, set key `security -> INSTALL_LOCK` to be `true` in file `custom/conf/app.ini` in order to run from source.
+
 - For developers, you can enable live compile by executing `bee run` in the Gogs source folder
  - Install [bee](https://github.com/beego/bee) tool: `go get -u github.com/beego/bee`
 - For deployment, just use `./gogs web`
