@@ -1,3 +1,5 @@
+### gobuild.io is running under bug which provides bug build version to you, please download SQLite3 built-in version for now!!!
+
 You're free to download up-to-date binary from [gobuild.io](https://gobuild.io/download/github.com/gogits/gogs).
 
 ### V0.2.0(2014-4-1)
