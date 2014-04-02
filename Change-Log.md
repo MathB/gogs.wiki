@@ -1,7 +1,5 @@
 ### V0.3.0(2014-4-23)
 
-Total changes: **2**
-
 #### Bug fix
 
 [+] One-click copy button of clone URL in repository viewer [more detail](https://github.com/gogits/gogs/wiki/Known-Issues#repository-viewerurl-usernamereponame)
