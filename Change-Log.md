@@ -1,6 +1,6 @@
 ### V0.3.0(2014-4-23)
 
-Total changes: **1**
+Total changes: **2**
 
 #### Bug fix
 
