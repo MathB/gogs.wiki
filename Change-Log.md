@@ -4,7 +4,7 @@ Total changes: **1**
 
 #### Bug fix
 
-[+] One-click copy button of clone URL in repository viewer, [more detail](https://github.com/gogits/gogs/wiki/Known-Issues#repository-viewerurl-usernamereponame)
+[+] One-click copy button of clone URL in repository viewer [more detail](https://github.com/gogits/gogs/wiki/Known-Issues#repository-viewerurl-usernamereponame)
 #### Improvement
 
 [+] Add corresponding issue link to create issue notify mail
