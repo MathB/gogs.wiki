@@ -2,7 +2,8 @@
 
 #### Bug fix
 
-- One-click copy button of clone URL in repository viewer([note](https://github.com/gogits/gogs/wiki/Known-Issues#repository-viewerurl-usernamereponame))
+- One-click copy button of clone URL in repository viewer doesn't work([note](https://github.com/gogits/gogs/wiki/Known-Issues#repository-viewerurl-usernamereponame))
+- Doesn't delete corresponding accesses when delete user
 
 #### Improvement
 
