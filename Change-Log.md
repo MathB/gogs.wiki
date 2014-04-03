@@ -11,7 +11,7 @@
 
 #### Feature
 
-- Support rename repository.
+- Support rename repository/user.
 
 ### V0.2.0(2014-4-1)
 
