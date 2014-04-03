@@ -2,11 +2,15 @@
 
 #### Bug fix
 
-- One-click copy button of clone URL in repository viewer [>> note](https://github.com/gogits/gogs/wiki/Known-Issues#repository-viewerurl-usernamereponame)
+- One-click copy button of clone URL in repository viewer([note](https://github.com/gogits/gogs/wiki/Known-Issues#repository-viewerurl-usernamereponame))
 
 #### Improvement
 
 - Add corresponding issue link to create issue notify mail
+
+#### Feature
+
+- Support rename repository.
 
 ### V0.2.0(2014-4-1)
 
