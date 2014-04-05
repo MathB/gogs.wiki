@@ -13,6 +13,7 @@
 
 - Support rename repository/user.
 - Support transfer repository.
+- Support reset user password.
 
 ### V0.2.0(2014-4-1)
 
