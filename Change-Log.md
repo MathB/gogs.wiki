@@ -9,8 +9,8 @@
 #### Improvement
 
 - Add corresponding issue link to create issue notify mail
-- Add salt for every single user **BREAKING CHANGE**
-- Use PBKDF2 and user salt for encoding user password **BREAKING CHANGE**
+- Add salt for every single user
+- Use PBKDF2 and user salt for encoding user password([note](https://github.com/gogits/gogs/wiki/Troubleshooting#upgrade-from-v020))
 
 #### Feature
 
