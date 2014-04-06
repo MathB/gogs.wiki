@@ -1,5 +1,3 @@
-### Setup server locally
-
 ### Git
 
 #### `git push` through SSH get error `bash /path/to/gogs: no such file or directory`
@@ -22,6 +20,10 @@ In order to prevent unexpected exceptions, your user/repository name will be con
 This is because Google does not trust your server, so first you need to visit https://accounts.google.com and log in, then go to https://accounts.google.com/DisplayUnlockCaptcha click `continue`. Now copy the link looks like this(prompt in Gogs server log): https://accounts.google.com/ContinueSignIn?sarp=1&scc=1&plt=AKgnsbvPPN_E_25__nyS*******f18O9uuLNtz0Imw and log in again. Things should work now. Last but not the least, check you `spam` box in case your mail service provider thinks your gmail is a spammer.
 
 ### Other
+
+#### Upgrade from `v0.2.0`
+
+- More secure way to encode user password, so all old users are asked to reset password(URL:`/user/forget_password`).
 
 #### `GLIBC_2.14 not found`
 
