@@ -4,10 +4,13 @@
 
 - One-click copy button of clone URL in repository viewer doesn't work([note](https://github.com/gogits/gogs/wiki/Known-Issues#repository-viewerurl-usernamereponame))
 - Doesn't delete corresponding accesses when delete user
+- Server log doesn't log into correct file.
 
 #### Improvement
 
 - Add corresponding issue link to create issue notify mail
+- Add salt for every single user **BREAKING CHANGE**
+- Use PBKDF2 and user salt for encoding user password **BREAKING CHANGE**
 
 #### Feature
 
