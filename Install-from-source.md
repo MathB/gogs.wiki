@@ -16,6 +16,8 @@
 - [github.com/go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) or [github.com/lib/pq](https://github.com/lib/pq)
 - [github.com/beego/redigo/redis](https://github.com/beego/redigo/redis) or [github.com/beego/memcache](https://github.com/beego/memcache)
 - [github.com/lunny/xorm](https://github.com/lunny/xorm)
+- [github.com/qiniu/log][https://github.com/qiniu/log]
+- [code.google.com/p/goauth2](http://code.google.com/p/goauth2)
 
 ### Install
 
