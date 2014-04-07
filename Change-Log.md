@@ -17,6 +17,7 @@
 - Support rename repository/user.
 - Support transfer repository.
 - Support reset user password.
+- Support detect `@someone`, `#issueNum`, SHA1 and issue link in markdown render.
 
 ### V0.2.0(2014-4-1)
 
