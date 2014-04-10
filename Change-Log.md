@@ -19,6 +19,7 @@
 - Support reset user password.
 - Support detect `@someone`, `#issueNum`, SHA1 and issue link in markdown render.
 - Support mail notify for someone is mentioned in creating issue.
+- Support `go get` in `meta` block.
 
 ### V0.2.0(2014-4-1)
 
