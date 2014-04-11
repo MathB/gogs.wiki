@@ -22,6 +22,7 @@
 - Support mail notify for someone is mentioned in creating issue.
 - Support `go get` in `meta` block.
 - Support setting default branch.
+- Support HTTP(S) push.
 
 ### V0.2.0(2014-4-1)
 
