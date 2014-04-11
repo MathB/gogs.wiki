@@ -25,6 +25,10 @@
 - Support HTTP(S) push.
 - Support deploy with Docker([note](https://github.com/gogits/gogs/tree/master/dockerfiles)).
 
+#### Other
+
+- Git version requirement for both server and client sides becomes v1.6.6(Smart HTTP support).
+
 ### V0.2.0(2014-4-1)
 
 - First public release.
