@@ -27,7 +27,7 @@
 
 #### Other
 
-- Git version requirement for both server and client sides becomes v1.6.6(Smart HTTP support).
+- Git version requirement for both server and client sides become v1.6.6(Smart HTTP support).
 
 ### V0.2.0(2014-4-1)
 
