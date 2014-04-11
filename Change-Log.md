@@ -24,6 +24,7 @@
 - Support setting default branch.
 - Support HTTP(S) push.
 - Support deploy with Docker([note](https://github.com/gogits/gogs/tree/master/dockerfiles)).
+- Support search commits by keyword in specific branch.
 
 #### Other
 
