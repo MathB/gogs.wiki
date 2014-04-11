@@ -23,6 +23,7 @@
 - Support `go get` in `meta` block.
 - Support setting default branch.
 - Support HTTP(S) push.
+- Support deploy with docker([note](https://github.com/gogits/gogs/tree/master/dockerfiles)).
 
 ### V0.2.0(2014-4-1)
 
