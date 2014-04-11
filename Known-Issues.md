@@ -1,5 +1,7 @@
 This sheet shows the known issues with latest **release(v0.2.0)** version, be aware of them will reduce exceptions and improve your user experience. Some of them might be fixed in up-to-date code. See [Change Log](Change-Log) for getting up-to-date information about what issue has been fixed since last release.
 
+Anything that is related to some version(e.g. `v0.3.0`) is not a promise but a early stage plan.
+
 ### Compatibility
 
 #### User
