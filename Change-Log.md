@@ -12,6 +12,7 @@
 - Add salt for every single user
 - Use PBKDF2 and user salt for encoding user password([note](https://github.com/gogits/gogs/wiki/Troubleshooting#upgrade-from-v020))
 - Huge time, CPU and memory reduction of getting repository files 
+- Show commits list by page, not all at once
 
 #### Feature
 
