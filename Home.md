@@ -16,7 +16,3 @@
 - [Customize your Gogs](Customize-your-Gogs)
 - [FAQs](FAQs)
 - [Troubleshooting](Troubleshooting)
-
-### Road Map
-
-See [Milestones](https://github.com/gogits/gogs/issues/milestones) page.
