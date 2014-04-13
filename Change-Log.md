@@ -29,6 +29,7 @@
 - Support search commits by keyword in specific branch.
 - Support private repository
 - Support migrate and mirror public/private repository
+- Support social account login(GitHub, Google, QQ, Weibo)
 
 #### Other
 
