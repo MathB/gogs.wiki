@@ -30,6 +30,7 @@
 - Support private repository
 - Support migrate and mirror public/private repository
 - Support social account login(GitHub, Google, QQ, Weibo)
+- Support view and add new release(use existing tag or create a new one)
 
 #### Other
 
