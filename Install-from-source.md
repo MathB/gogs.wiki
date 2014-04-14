@@ -17,7 +17,6 @@
 - [github.com/lunny/xorm](https://github.com/lunny/xorm)
 - [github.com/qiniu/log](https://github.com/qiniu/log)
 - [github.com/robfig/cron](https://github.com/robfig/cron)
-- [code.google.com/p/goauth2](http://code.google.com/p/goauth2)
 
 ### Install
 
