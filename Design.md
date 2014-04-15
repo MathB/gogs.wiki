@@ -16,6 +16,7 @@
  - `/auth` - authorization and forms
  - `/avatar` - avatar cache service
  - `/base` - base functions and types
+ - `/cron` - cron tasks
  - `/log` - log wrapper of gogits/log
  - `/mailer` - mail service
  - `/middleware` - custom middlewares  
