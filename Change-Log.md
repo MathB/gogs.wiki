@@ -17,16 +17,16 @@
 
 #### Feature
 
-- Support rename repository/user.
-- Support transfer repository.
-- Support reset user password.
-- Support detect `@someone`, `#issueNum`, SHA1 and issue link in markdown render.
-- Support mail notify for someone is mentioned in creating issue.
-- Support `go get` in `meta` block.
-- Support setting default branch.
-- Support HTTP(S) push.
-- Support deploy with Docker([note](https://github.com/gogits/gogs/tree/master/dockerfiles)).
-- Support search commits by keyword in specific branch.
+- Support rename repository/user
+- Support transfer repository
+- Support reset user password
+- Support detect `@someone`, `#issueNum`, SHA1 and issue link in markdown render
+- Support mail notify for someone is mentioned in creating issue
+- Support `go get` in `meta` block
+- Support setting default branch
+- Support HTTP(S) push
+- Support deploy with Docker([note](https://github.com/gogits/gogs/tree/master/dockerfiles))
+- Support search commits by keyword in specific branch
 - Support private repository
 - Support migrate and mirror public/private repository
 - Support social account login(GitHub, Google, QQ, Weibo)
