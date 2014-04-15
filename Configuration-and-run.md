@@ -39,5 +39,4 @@ Yes, why don't you just edit `conf/app.ini`? The reason is that to keep your cus
 
 ### For Deployment
 - Just use `./gogs web`
-
-Finally, go to `/install` to do your first-time run configuration.
+- Go to `/install` to do your first-time run configuration.
