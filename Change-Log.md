@@ -32,6 +32,7 @@
 - Support social account login(GitHub, Google, QQ, Weibo)
 - Support view and add new release(use existing tag or create a new one)
 - Support download zip archive from any given commit
+- Support browse code by tag
 
 #### Other
 
