@@ -42,6 +42,10 @@ If you see anything like `%(X)s`, it's the feature powered by [goconfig](https:/
 - `USER`: User name of system mailer(usually just your e-mail address).
 - `PASSWD`: Password of you mailer.
 
+## OAuth
+
 ## Cache
 
 ## Session
+
+## Log
