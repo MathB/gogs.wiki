@@ -1,4 +1,4 @@
-To explore more awesome features of Gogs, you need to fully understand its configuration, and this section will definitely lead you from nothing to everything.
+This is a cheat sheet for Gogs configuration file, it helps some if you want to fully understand how it powers Gogs.
 
 Before we get started, make sure you know any change of configuration should be made in `custom/conf/app.ini` rather than `conf/app.ini`.
 
