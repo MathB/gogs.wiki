@@ -7,12 +7,12 @@
 ### Installation
 
 - [Prerequirements](Prerequirements)
-- [Install from binary](https://github.com/gogits/gogs/wiki/Install-from-binary)
-- [Install from source](https://github.com/gogits/gogs/wiki/Install-from-source)
+- [Install from binary](Install-from-binary)
+- [Install from source](Install-from-source)
 - [Configuration and run](Configuration and run)
 
 ### Go Further
 
-- [Customize your Gogs](Customize-your-Gogs)
 - [FAQs](FAQs)
 - [Troubleshooting](Troubleshooting)
+- [Configuration Cheat Sheet](Configuration-Cheat-Sheet)
