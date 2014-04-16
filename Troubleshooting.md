@@ -13,6 +13,17 @@ In order to prevent unexpected exceptions, your user/repository name will be con
 - Name equals to any word of `"raw", "install", "api", "avatar", "user", "help", "stars", "issues", "pulls", "commits", "repo", "template", "admin"`.
 - Name has suffix `".git"`.
 
+### Cache
+
+#### `cache: unknown adaptername "memcache" (forgotten import?)`
+
+To prevent unnecessary import of package, we use build tags to specify when needed:
+
+- Download: `go get -tags memcache github.com/gogits.gogs`
+- Build: `go build -tags memcache`
+
+Same steps for `redis` when you want it to be the cache adapter.
+
 ### Use Gmail as mailer
 
 #### Error 534: `Please log in via your web browser and then try again`
