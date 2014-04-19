@@ -10,9 +10,9 @@ You're free to download up-to-date binary from [gobuild.io](https://gobuild.io/d
 - General builds: Windows() - Linux() - Mac OS X()
 - Official builds: Windows - Linux - Mac OS X
 
+See [Configuration and run](Configuration-and-run) to go further.
+
 ### V0.2.0(2014-4-1)
 
 - General builds: Windows([i386](http://gobuild.io/github.com/gogits/gogs/v0.2.0/windows/386) [amd64](http://gobuild.io/github.com/gogits/gogs/v0.2.0/windows/amd64)) - Linux([i386](http://gobuild.io/github.com/gogits/gogs/v0.2.0/linux/386) [amd64](http://gobuild.io/github.com/gogits/gogs/v0.2.0/linux/amd64)) - Max OS X([i386](http://gobuild.io/github.com/gogits/gogs/v0.2.0/darwin/386) [amd64](http://gobuild.io/github.com/gogits/gogs/v0.2.0/darwin/amd64))
 - Official builds: Binaries lost after re-install the server :(
-
-See [Configuration and run](Configuration-and-run) to go further.
