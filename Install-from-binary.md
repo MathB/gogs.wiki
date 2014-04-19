@@ -7,7 +7,7 @@ You're free to download up-to-date binary from [gobuild.io](https://gobuild.io/d
 
 ### V0.3.0(2014-4-23)
 
-- General builds: 
+- General builds: Windows() - Linux() - Mac OS X()
 - Official builds: Windows - Linux - Mac OS X
 
 ### V0.2.0(2014-4-1)
