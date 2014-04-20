@@ -36,7 +36,15 @@ $ go get -u github.com/gogits/gogs
 
 # Build main program
 $ cd $GOPATH/src/github.com/gogits/gogs
-$ go build # Use `go build -tags sqlite` to enable SQLite3
+$ go build
+```
+
+If you need enable SQLite3, please delete all related files with Gogs and do:
+
+```
+$ go get -u -tags sqlite github.com/gogits/gogs
+$ cd $GOPATH/src/github.com/gogits/gogs
+$ go build -tags sqlite
 ```
 
 See [Configuration and run](Configuration-and-run) to go further.
