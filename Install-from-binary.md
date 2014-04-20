@@ -1,8 +1,8 @@
-You're free to download up-to-date binary from [gobuild.io](https://gobuild.io/download/github.com/gogits/gogs).
+You're free to download up-to-date binary from [gobuild.io](http://gobuild.io/download/github.com/gogits/gogs).
 
 #### Builds types
 
-- General builds: provided by [gobuild.io](https://gobuild.io/download/github.com/gogits/gogs).
+- General builds: provided by [gobuild.io](http://gobuild.io/download/github.com/gogits/gogs).
 - Official builds: 64-bit machine only, with SQLite3, redis, memcache drivers built-in.
 
 ### V0.3.0(2014-4-23)
