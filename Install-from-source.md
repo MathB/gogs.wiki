@@ -7,7 +7,7 @@
 ### Third-party packages
 
 - [github.com/codegangsta/cli](https://github.com/codegangsta/cli)
-- [github.com/codegangsta/martini](https://github.com/codegangsta/martini)
+- [github.com/go-martini/martini](https://github.com/go-martini/martini)
 - [github.com/Unknwon/cae/zip](https://github.com/Unknwon/cae)
 - [github.com/Unknwon/goconfig](https://github.com/Unknwon/goconfig)
 - [github.com/nfnt/resize](https://github.com/nfnt/resize)
