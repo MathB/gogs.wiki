@@ -39,7 +39,7 @@ $ cd $GOPATH/src/github.com/gogits/gogs
 $ go build
 ```
 
-If you need to enable SQLite3, please delete all related files with Gogs and do:
+If you need to enable SQLite3, please delete all related files with Gogs in `$GOPATH/pkg` and do:
 
 ```
 $ go get -u -tags sqlite github.com/gogits/gogs
