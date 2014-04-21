@@ -1,16 +1,12 @@
-This sheet shows the known issues with latest **release(v0.2.0)** version, be aware of them will reduce exceptions and improve your user experience. Some of them might be fixed in up-to-date code. See [Change Log](Change-Log) for getting up-to-date information about what issue has been fixed since last release.
+This sheet shows the known issues with latest **release(v0.3.0)** version, be aware of them will reduce exceptions and improve your user experience. Some of them might be fixed in up-to-date code. See [Change Log](Change-Log) for getting up-to-date information about what issue has been fixed since last release.
 
-Anything that is related to some version(e.g. `v0.3.0`) is not a promise but a early stage plan.
+Anything that is related to some version(e.g. `v0.4.0`) is not a promise but a early stage plan.
 
 ### Compatibility
 
 #### Go
 
 Undetermined error in Go tip, please use Go 1.2 or Go 1.2.1.
-
-#### User
-
-Due to security problem that is described in [#42](https://github.com/gogits/gogs/issues/42), `v0.3.0` will not be compatible with `v0.2.0`. However, we may provide feature that allows you send reset password e-mail to all of your users.
 
 #### Issue
 
