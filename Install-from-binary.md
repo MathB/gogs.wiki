@@ -8,7 +8,7 @@ You're free to download up-to-date binary from [gobuild.io](http://gobuild.io/do
 ### V0.3.0(2014-4-23)
 
 - General builds: Windows() - Linux() - Mac OS X()
-- Official builds: Windows - Linux - [Mac OS X](http://gogs.qiniudn.com/gogs_v0.3.0_darwin_amd64.zip)
+- Official builds: Windows - [Linux](http://gogs.qiniudn.com/gogs_v0.3.0_linux_amd64.zip) - [Mac OS X](http://gogs.qiniudn.com/gogs_v0.3.0_darwin_amd64.zip)
 
 See [Configuration and run](Configuration-and-run) to go further.
 
