@@ -49,7 +49,7 @@ Try `sudo apt-get -t testing install libc6-dev`.
 You got error message like follows in start:
 
 ```
-[FATAL][github.com/gogits/gogs/modules/base] conf.go:287: Cannot load config file(/Users/jiahuachen/Applications/Go/src/github.com/gogits/gogs/custom/conf/app.ini): could not parse line: ; App name that shows on every page title
+[FATAL][github.com/gogits/gogs/modules/base] conf.go:287: Cannot load config file(/Users/.../gogits/gogs/custom/conf/app.ini): could not parse line: ; App name that shows on every page title
 ```
 
 It may because you save the file as `UTF8 with BOM`(normally happens in Windows), please change it to `UTF8`.
