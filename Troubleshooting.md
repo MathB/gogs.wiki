@@ -35,7 +35,7 @@ use gogs;
 set global storage_engine=INNODB;
 ```
 
-After that, go to `http://:3000/install` and everything works fine(thanks [@linc01n](https://github.com/linc01n)).
+After that, go to [http://localhost:3000/install](http://localhost:3000/install) and everything works fine(thanks [@linc01n](https://github.com/linc01n)).
 
 ### Mailer
 
