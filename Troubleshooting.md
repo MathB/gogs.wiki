@@ -24,6 +24,19 @@ To prevent unnecessary import of package, we use build tags to specify when need
 
 Same steps for `redis` when you want it to be the cache adapter.
 
+### MySQL
+
+#### `Error 1071: Specified key was too long; max key length is 1000 bytes`
+
+It is caused by MyISAM. Once you import the `config/mysql.sql` then login into mysql and run:
+
+```sql
+use gogs;
+set global storage_engine=INNODB;
+```
+
+After that, go to http://:3000/install and everything works fine(thanks [@linc01n](https://github.com/linc01n)).
+
 ### Mailer
 
 #### Cannot send e-mail
