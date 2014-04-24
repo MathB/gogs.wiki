@@ -1,3 +1,9 @@
+### V0.3.1
+
+#### Bug fix
+
+- Panic when try to get author of tag when there isn't one [#92](https://github.com/gogits/gogs/issues/92)
+
 ### V0.3.0(2014-4-23)
 
 #### Bug fix
