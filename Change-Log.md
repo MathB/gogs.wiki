@@ -8,7 +8,7 @@
 #### Other
 
 - Batch of typo and grammar fix
-- Giving solution for MySQL initialization error with using wrong engine([note](https://github.com/gogits/gogs/wiki/Troubleshooting#error-1071-specified-key-was-too-long-max-key-length-is-1000-bytes))
+- Giving solution for MySQL initialization error when use wrong engine([note](https://github.com/gogits/gogs/wiki/Troubleshooting#error-1071-specified-key-was-too-long-max-key-length-is-1000-bytes))
 
 ### V0.3.0(2014-4-23)
 
