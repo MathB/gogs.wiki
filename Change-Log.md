@@ -7,7 +7,7 @@
 
 #### Feature
 
-- Add basic support for LDAP/Microsoft Active Directory [#112](https://github.com/gogits/gogs/pull/112)
+- Basic support for LDAP/Microsoft Active Directory [#112](https://github.com/gogits/gogs/pull/112)
 
 #### Other
 
