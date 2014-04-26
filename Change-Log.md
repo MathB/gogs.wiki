@@ -3,6 +3,12 @@
 #### Bug fix
 
 - Panic when try to get author of tag when there isn't one [#92](https://github.com/gogits/gogs/issues/92)
+- Problems with Docker setup scripts [#124](https://github.com/gogits/gogs/pull/124) [#129](https://github.com/gogits/gogs/pull/129)
+
+#### Other
+
+- Batch of typo and grammar fix
+- Giving solution for MySQL initialization error with using wrong engine([note](https://github.com/gogits/gogs/wiki/Troubleshooting#error-1071-specified-key-was-too-long-max-key-length-is-1000-bytes))
 
 ### V0.3.0(2014-4-23)
 
