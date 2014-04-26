@@ -5,6 +5,10 @@
 - Panic when try to get author of tag when there isn't one [#92](https://github.com/gogits/gogs/issues/92)
 - Problems with Docker setup scripts [#124](https://github.com/gogits/gogs/pull/124) [#129](https://github.com/gogits/gogs/pull/129)
 
+#### Feature
+
+- Add basic support for LDAP/Microsoft Active Directory [#112](https://github.com/gogits/gogs/pull/112)
+
 #### Other
 
 - Batch of typo and grammar fix
