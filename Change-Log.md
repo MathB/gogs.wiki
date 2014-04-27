@@ -4,7 +4,7 @@
 
 - Panic when try to get author of tag when there isn't one [#92](https://github.com/gogits/gogs/issues/92)
 - Problems with Docker setup scripts [#124](https://github.com/gogits/gogs/pull/124) [#129](https://github.com/gogits/gogs/pull/129)
-- Picture overflows when size is extremely large
+- Picture overflows when size is extremely large in single file page
 
 #### Feature
 
