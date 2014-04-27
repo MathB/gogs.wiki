@@ -13,6 +13,7 @@
 #### Feature
 
 - Basic support for LDAP/Microsoft Active Directory [#112](https://github.com/gogits/gogs/pull/112)
+- Offline mode to disable fetch static resources from CDN
 
 #### Other
 
