@@ -49,9 +49,9 @@ This is because Google does not trust your server, so first you need to visit ht
 
 ### Other
 
-#### Upgrade from `v0.2.0`
+#### `Error 1062: Duplicate entry 'Unknown-Mac' for key 'UQE_public_key_name'`
 
-- More secure way to encode user password, so all old users are asked to reset password(URL:`/user/forget_password`).
+It is led by legacy code, `public_key` table used to have `UQE_public_key_name` unique rule for SSH key name in very early version. You can delete that unique rule manually to fix this problem.
 
 #### `GLIBC_2.14 not found`
 
@@ -66,3 +66,7 @@ You got error message like follows in start:
 ```
 
 It may because you save the file as `UTF8 with BOM`(normally happens in Windows), please change it to `UTF8`.
+
+#### Upgrade from `v0.2.0`
+
+- More secure way to encode user password, so all old users are asked to reset password(URL:`/user/forget_password`).
