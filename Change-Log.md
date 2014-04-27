@@ -6,6 +6,10 @@
 - Problems with Docker setup scripts [#124](https://github.com/gogits/gogs/pull/124) [#129](https://github.com/gogits/gogs/pull/129)
 - Picture overflows when size is extremely large in single file page
 
+#### Improvement
+
+- Remember database option in install page
+
 #### Feature
 
 - Basic support for LDAP/Microsoft Active Directory [#112](https://github.com/gogits/gogs/pull/112)
