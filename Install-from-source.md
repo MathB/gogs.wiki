@@ -17,6 +17,7 @@
 - [github.com/lunny/xorm](https://github.com/lunny/xorm)
 - [github.com/qiniu/log](https://github.com/qiniu/log)
 - [github.com/robfig/cron](https://github.com/robfig/cron)
+- [github.com/juju2013/goldap](https://github.com/juju2013/goldap)
 
 ### Install
 
