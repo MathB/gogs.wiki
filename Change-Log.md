@@ -8,7 +8,7 @@
 
 #### Improvement
 
-- Remember database option in install page
+- Remember database option status in install page
 
 #### Feature
 
