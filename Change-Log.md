@@ -18,6 +18,7 @@
 
 - Batch of typo and grammar fix
 - Solution for MySQL initialization error when use wrong engine([note](https://github.com/gogits/gogs/wiki/Troubleshooting#error-1071-specified-key-was-too-long-max-key-length-is-1000-bytes))
+- Make SQLite3 as default database option when enabled
 
 ### V0.3.0(2014-4-23)
 
