@@ -5,6 +5,13 @@ You're free to download up-to-date binary from [gobuild.io](http://gobuild.io/do
 - General builds: provided by [gobuild.io](http://gobuild.io/download/github.com/gogits/gogs).
 - Official builds: 64-bit machine only, with SQLite3, redis, memcache drivers built-in.
 
+### V0.3.1(2014-4-28)
+
+- General builds: Windows([i386](http://gobuild.io/github.com/gogits/gogs/v0.3.1/windows/386) [amd64](http://gobuild.io/github.com/gogits/gogs/v0.3.1/windows/amd64)) - Linux([i386](http://gobuild.io/github.com/gogits/gogs/v0.3.1/linux/386) [amd64](http://gobuild.io/github.com/gogits/gogs/v0.3.1/linux/amd64)) - Max OS X([i386](http://gobuild.io/github.com/gogits/gogs/v0.3.1/darwin/386) [amd64](http://gobuild.io/github.com/gogits/gogs/v0.3.1/darwin/amd64))
+- Official builds: 
+ - CDN: [Windows](http://gogs.qiniudn.com/gogs_v0.3.1_windows_amd64.zip) - [Linux](http://gogs.qiniudn.com/gogs_v0.3.1_linux_amd64.zip) - [Mac OS X](http://gogs.qiniudn.com/gogs_v0.3.1_darwin_amd64.zip)
+ - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.3.1)
+
 ### V0.3.0(2014-4-23)
 
 - General builds: Windows([i386](http://gobuild.io/github.com/gogits/gogs/v0.3.0/windows/386) [amd64](http://gobuild.io/github.com/gogits/gogs/v0.3.0/windows/amd64)) - Linux([i386](http://gobuild.io/github.com/gogits/gogs/v0.3.0/linux/386) [amd64](http://gobuild.io/github.com/gogits/gogs/v0.3.0/linux/amd64)) - Max OS X([i386](http://gobuild.io/github.com/gogits/gogs/v0.3.0/darwin/386) [amd64](http://gobuild.io/github.com/gogits/gogs/v0.3.0/darwin/amd64))
