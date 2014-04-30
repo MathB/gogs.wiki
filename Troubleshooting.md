@@ -4,6 +4,10 @@
 
 That's because you change the location of Gogs server after a while and the old path was hard coded into `~/.ssh/authorized_keys` file.
 
+#### `repo.NewRepoContext(fail to set git user.email):`
+
+It happens when Windows users install Git Bash without enabling the `cmd` option, please reinstall and enable it.
+
 ### Register/create user/repository
 
 #### `Repository/User name contains illegal characters`
