@@ -1,6 +1,5 @@
 ### Overview
 
-- [Known Issues](Known-Issues)
 - [Change Log](Change Log)
 
 ### Installation
