@@ -1,10 +1,3 @@
-### Installation
-
-- [Prerequirements](Prerequirements)
-- [Install from binary](Install-from-binary)
-- [Install from source](Install-from-source)
-- [Configuration and run](Configuration and run)
-
 ### Go Further
 
 - [Configuration Cheat Sheet](Configuration-Cheat-Sheet)
