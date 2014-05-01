@@ -1,6 +1,5 @@
 ### Overview
 
-- [Design](Design)
 - [Known Issues](Known-Issues)
 - [Change Log](Change Log)
 
