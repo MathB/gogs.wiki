@@ -1,7 +1,3 @@
-### Overview
-
-- [Change Log](Change Log)
-
 ### Installation
 
 - [Prerequirements](Prerequirements)
