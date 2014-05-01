@@ -1,4 +1,1 @@
-### Go Further
-
-- [Configuration Cheat Sheet](Configuration-Cheat-Sheet)
-- [Release and tips blogs](Release-and-tips-blogs)
+Everything has been moved to [gogs.io](http://gogs.io).
