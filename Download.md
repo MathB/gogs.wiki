@@ -28,3 +28,11 @@ All downloads come with MySQL and PostgreSQL support, and build with tags `redis
 |Linux|amd64|:white_check_mark:|:x:|:white_check_mark:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.5_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.5)|
 |Windows|amd64|:white_check_mark:|:x:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.5_windows_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.5)|
 |Mac OS|amd64|:white_check_mark:|:x:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.5_darwin_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.5)|
+
+### v0.6.3 @ 2015-8-2
+
+|System|Type|SQLite|TiDB|PAM|Download|
+|------|----|------|----|---|--------|
+|Linux|amd64|:white_check_mark:|:x:|:white_check_mark:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.3_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.3)|
+|Windows|amd64|:white_check_mark:|:x:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.3_windows_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.3)|
+|Mac OS|amd64|:white_check_mark:|:x:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.3_darwin_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.3)|
