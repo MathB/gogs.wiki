@@ -6,12 +6,12 @@ All downloads come with MySQL and PostgreSQL support, and build with tags `redis
 
 |System|Type|SQLite|TiDB|PAM|Download|
 |------|----|------|----|---|--------|
-|Linux|386|:white_check_mark:|:x:|:white_check_mark:|
-|Linux|amd64|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Linux|arm|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Windows|386|:x:|:white_check_mark:|:x:|
-|Windows|amd64|:white_check_mark:|:white_check_mark:|:x:|
-|Mac OS|amd64|:white_check_mark:|:white_check_mark:|:x:|
+|Linux|386|:white_check_mark:|:x:|:white_check_mark:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.15_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.15)|
+|Linux|amd64|:white_check_mark:|:white_check_mark:|:white_check_mark:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.15_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.15)|
+|Linux|arm|:white_check_mark:|:white_check_mark:|:white_check_mark:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.15_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.15)|
+|Windows|386|:x:|:white_check_mark:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.15_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.15)|
+|Windows|amd64|:white_check_mark:|:white_check_mark:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.15_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.15)|
+|Mac OS|amd64|:white_check_mark:|:white_check_mark:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.15_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.15)|
 
 ### v0.6.9 @ 2015-9-5
 
