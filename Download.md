@@ -41,6 +41,6 @@ All downloads come with MySQL and PostgreSQL support, and build with tags `redis
 
 |System|Type|SQLite|TiDB|PAM|Download|
 |------|----|------|----|---|--------|
-|Linux|amd64|:white_check_mark:|:x:|:white_check_mark:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.1_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.1)|
+|Linux|amd64|:white_check_mark:|:x:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.1_linux_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.1)|
 |Windows|amd64|:white_check_mark:|:x:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.1_windows_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.1)|
 |Mac OS|amd64|:white_check_mark:|:x:|:x:|[CDN](http://7d9nal.com2.z0.glb.qiniucdn.com/gogs_v0.6.1_darwin_amd64.zip) - [GitHub](https://github.com/gogits/gogs/releases/tag/v0.6.1)|
