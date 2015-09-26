@@ -2,7 +2,7 @@
 
 All downloads come with MySQL and PostgreSQL support, and build with tags `redis memcache cert`. Keep in mind that support status may be different from older releases, please follow the instructions on older Gogs instances.
 
-### v0.6.15 (unreleased)
+### v0.6.15
 
 |System|Type|SQLite|TiDB|PAM|Download|
 |------|----|------|----|---|--------|
