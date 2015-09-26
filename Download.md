@@ -6,10 +6,10 @@ All downloads come with MySQL and PostgreSQL support, and build with tags `redis
 
 |System|Type|SQLite|TiDB|PAM|Download|
 |------|----|------|----|---|--------|
-|Linux|i386|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|Linux|386|:white_check_mark:|:white_check_mark:|:white_check_mark:|
 |Linux|amd64|:white_check_mark:|:white_check_mark:|:white_check_mark:|
 |Linux|arm|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Windows|i386|:x:|:white_check_mark:|:x:|
+|Windows|386|:x:|:white_check_mark:|:x:|
 |Windows|amd64|:white_check_mark:|:white_check_mark:|:x:|
 |Mac OS|amd64|:white_check_mark:|:white_check_mark:|:x:|
 
