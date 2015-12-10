@@ -1,0 +1,1 @@
+This document describes requirements and best practices for contributing code (Pull Request) to Gogs project.
