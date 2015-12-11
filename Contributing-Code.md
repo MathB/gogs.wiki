@@ -5,6 +5,8 @@ If you have/found any concern/problem with this document, **DO NOT** create an i
 ### Those We Do Accept
 
 1. Typos in template files or code comments.
+2. Bug fixes or feature implementations (be sure to discuss first).
+2. Issues that are labeled as [help wanted](https://github.com/gogits/gogs/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) (be sure to claim first to prevent two people work on the same thing).
 
 ### Those We Do Not Accept
 
